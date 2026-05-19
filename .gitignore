@@ -1,0 +1,55 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Secrets / credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+secrets*
+
+# Outputs operativos (NEVER commit — privacidad R2)
+outputs/
+baseline/
+data/raw/
+data/private/
+logs/
+reports/private/
+*.log
+*.evtx
+*.csv
+*.json
+*.xml
+*.txt
+!README*.txt
+
+# Capturas y binarios con datos del entorno
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.webp
+screenshot*
+capture*
+
+# Tareas internas
+**/STATUS.md
+**/PROGRESS.md
+**/BACKLOG.md
+**/CHANGELOG.md
+*_internal_*.md
+*_private_*.md
+
+# Iteraciones específicas (fuera del scope público)
+iterations/private/
+ADR_*_private.md
+TASK_*_private.md
