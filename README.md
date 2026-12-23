@@ -1,11 +1,11 @@
 # Seguridad PC · Hardening Framework (Windows) — Showcase
 
-**Engineered by [Kamil Slodki](https://www.linkedin.com/in/kamilslodki/)** · Valencia, España · Remote-first
+**Engineered by [Kamil Slodki](https://www.linkedin.com/in/kamil-adrian-slodki/)** · Valencia, España · Remote-first
 
 **Framework metodológico de seguridad y hardening defensivo para PC Windows, estructurado en 10 dominios técnicos (baseline · superficie · parching · credenciales · navegador · red & firewall · persistencias · backups · detección · iteraciones) con modelo de 3 capas (prevención · detección · recuperación), 3 reglas bloqueantes operativas (R1 read-first lectura completa antes de modificar · R2 privacidad outputs operativos fuera del scope público · R3 scope locking cada iteración toca un dominio único), suite de scripts PowerShell read-only para diagnóstico, ADRs versionados con plantilla fija (contexto · decisión · alternativas · consecuencias · plan rollout · plan rollback), bootstrap formal por fases (Fase 0 inventario · Fases 1..N por dominio) y disciplina de documentación arc42 + ADR + runbooks. Stack PowerShell · Markdown · YAML.**
 
 [![Type](https://img.shields.io/badge/type-showcase%20%C2%B7%20metodolog%C3%ADa-blue.svg)](#sobre-este-showcase)
-[![Status](https://img.shields.io/badge/status-framework%20activo-success.svg)](#estado)
+[![Status](https://img.shields.io/badge/status-iteraci%C3%B3n%201%20cerrada%20%C2%B7%20en%20mantenimiento-success.svg)](#estado)
 [![Role](https://img.shields.io/badge/role-B2B%20Delivery%20Engineer%20%C2%B7%20Defensive%20Engineering-blueviolet.svg)](#contacto)
 [![Engineering Doctrine](https://img.shields.io/badge/engineering%20doctrine-5%20protocols-9cf.svg)](#sistema-operativo-de-ingeniería)
 [![Scope](https://img.shields.io/badge/scope-PC%20Windows%20%C2%B7%20defensive%20only-9cf.svg)](#alcance)
@@ -178,8 +178,10 @@ El aislamiento es deliberado: previene contaminación de scope entre instancias 
 
 ## Estado
 
-Framework formalizado y en aplicación continua bajo las 3 reglas bloqueantes:
+Framework formalizado, con su primera iteración cerrada y en mantenimiento:
 
+- **Iteración 1 cerrada (mayo de 2026)**: baseline de solo lectura completado y una primera remediación acotada ejecutada y verificada sobre los hallazgos prioritarios.
+- **Iteraciones siguientes** especificadas (credenciales · superficie) y pendientes de ejecutar; sin intervenciones nuevas desde entonces. El baseline queda como referencia para medir deriva cuando se retomen.
 - **Reglas R1/R2/R3** documentadas y operativas.
 - **ADRs versionados** con plantilla fija.
 - **Modelo 3 capas** documentado y aplicado.
@@ -236,7 +238,7 @@ Protocolo de documentación detallado (arc42 + ADR + runbooks + postmortems) en 
 **Kamil Slodki** — Valencia, España
 
 - Email: `solutions.satdata@gmail.com`
-- LinkedIn: [Kamil Slodki](https://www.linkedin.com/in/kamilslodki/)
+- LinkedIn: [Kamil Slodki](https://www.linkedin.com/in/kamil-adrian-slodki/)
 - Portfolio: [satdata-portfolio](https://github.com/KamilSlodki/satdata-portfolio)
 
 Disponible para **founding / staff AI roles** (remote · full-time + equity) y **B2B consulting / fractional CTO engagements** (retainer · day-rate · proyectos cerrados). Para consultas técnicas concretas, briefings de proyecto o detalles de compensación, escribir directamente al email comercial.
